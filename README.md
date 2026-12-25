@@ -1,6 +1,6 @@
 # Shaurya's 2025 portfolio website
 
-How my 2025 portfolio was built and how it did in its first month. The code is private. This page holds the results and the design.
+How my 2025 portfolio was built and how it did in September 2025. The code is private. This page holds the results and the design.
 
 [Visit shauryaparshad.com](https://shauryaparshad.com)
 
